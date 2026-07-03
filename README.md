@@ -69,4 +69,5 @@ The original static HTML pages remain in the repository as design references. Wo
 
 - White transparent wordmark: `assets/singathiwe-media-logo-wordmark.png`
 - Black transparent wordmark: `assets/singathiwe-media-logo-black.png`
-- Hero image: `assets/hero-black-female.png`
+- Hero image fallback: `assets/hero-black-female.png`
+- Optimized hero images: `assets/hero-black-female-640.webp`, `assets/hero-black-female-960.webp`, `assets/hero-black-female-1440.webp`, `assets/hero-black-female-1915.webp`

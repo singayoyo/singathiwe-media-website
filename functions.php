@@ -33,6 +33,23 @@ function singathiwe_media_assets() {
 }
 add_action( 'wp_enqueue_scripts', 'singathiwe_media_assets' );
 
+function singathiwe_media_preload_hero_image() {
+	if ( ! is_front_page() ) {
+		return;
+	}
+	?>
+	<link
+		rel="preload"
+		as="image"
+		type="image/webp"
+		href="<?php echo esc_url( get_theme_file_uri( '/assets/hero-black-female-1440.webp' ) ); ?>"
+		imagesrcset="<?php echo esc_url( get_theme_file_uri( '/assets/hero-black-female-640.webp' ) ); ?> 640w, <?php echo esc_url( get_theme_file_uri( '/assets/hero-black-female-960.webp' ) ); ?> 960w, <?php echo esc_url( get_theme_file_uri( '/assets/hero-black-female-1440.webp' ) ); ?> 1440w, <?php echo esc_url( get_theme_file_uri( '/assets/hero-black-female-1915.webp' ) ); ?> 1915w"
+		imagesizes="100vw"
+		fetchpriority="high">
+	<?php
+}
+add_action( 'wp_head', 'singathiwe_media_preload_hero_image', 1 );
+
 function singathiwe_media_nav_links() {
 	return array(
 		'about'           => __( 'About Us', 'singathiwe-media' ),

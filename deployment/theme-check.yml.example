@@ -32,7 +32,7 @@ jobs:
           mkdir -p build/singathiwe-media/assets build/singathiwe-media/inc
           cp style.css functions.php header.php footer.php front-page.php page.php index.php 404.php theme.json site-pages.css screenshot.png build/singathiwe-media/
           cp inc/page-content.php build/singathiwe-media/inc/
-          cp assets/hero-black-female.png assets/singathiwe-media-logo-wordmark.png assets/singathiwe-media-logo-black.png build/singathiwe-media/assets/
+          cp assets/hero-black-female.png assets/hero-black-female-*.webp assets/singathiwe-media-logo-wordmark.png assets/singathiwe-media-logo-black.png build/singathiwe-media/assets/
           cd build
           zip -qr singathiwe-media-theme.zip singathiwe-media
 
@@ -41,4 +41,3 @@ jobs:
         with:
           name: singathiwe-media-theme
           path: build/singathiwe-media-theme.zip
-

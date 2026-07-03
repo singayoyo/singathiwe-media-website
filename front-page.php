@@ -105,7 +105,13 @@ gtag('config', 'G-2M6V79H761');
   </div>
 
   <!-- Background image -->
-  <img src="<?php echo esc_url( get_theme_file_uri( '/assets/hero-black-female.png' ) ); ?>" alt="" class="pointer-events-none w-full h-full object-cover absolute top-0 right-0 bottom-0 left-0">
+  <picture class="pointer-events-none absolute inset-0 block w-full h-full">
+    <source
+      type="image/webp"
+      srcset="<?php echo esc_url( get_theme_file_uri( '/assets/hero-black-female-640.webp' ) ); ?> 640w, <?php echo esc_url( get_theme_file_uri( '/assets/hero-black-female-960.webp' ) ); ?> 960w, <?php echo esc_url( get_theme_file_uri( '/assets/hero-black-female-1440.webp' ) ); ?> 1440w, <?php echo esc_url( get_theme_file_uri( '/assets/hero-black-female-1915.webp' ) ); ?> 1915w"
+      sizes="100vw">
+    <img src="<?php echo esc_url( get_theme_file_uri( '/assets/hero-black-female.png' ) ); ?>" alt="" width="1915" height="821" fetchpriority="high" decoding="async" class="w-full h-full object-cover absolute top-0 right-0 bottom-0 left-0">
+  </picture>
 
   <div class="absolute top-0 right-0 bottom-0 left-0"></div>
 
